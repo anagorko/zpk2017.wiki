@@ -9,23 +9,23 @@
 * **14 marca 2018**. 
   Wskaźniki. Sterta i stos. Żywot zmiennej lokalnej. Operatory `new` i `delete`. Destruktor.
 * **21 marca 2018**. 
-  Dziedziczenie.
-* **28 marca 2018**. 
   Klasy `string` i `vector`. Obsługa plików. Modyfikator `const`.
+* **28 marca 2018**. 
+  Dziedziczenie. Abstrakcyjne klasy bazowe. Polimorfizm.
 * **4 kwietnia 2018**.
-  Abstrakcyjne klasy bazowe. Polimorfizm.
+  Mini-projekt *Weight Calculator*.
 * **11 kwietnia 2018**.
-  Projekt *Weight Calculator*.
-* **18 kwietnia 2018**.
   Rekurencja. Algorytmy: sortowanie bąbelkowe, przez scalanie i szybkie; wyszukiwanie binarne; algorytm Euklidesa; flood fill.
+* **18 kwietnia 2018**.
+  Programowanie grafiki: biblioteka Allegro (podstawy). 
 * **25 kwietnia 2018**.
-  Programowanie grafiki: biblioteka Allegro (podstawy). Prezentacja tematów projektów.
+  Anatomia kolejki zdarzeń: mini-projekt *Fizyka 2D*. 
 * **9 maja 2018**.
-  Anatomia kolejki zdarzeń: mini-projekt *Fizyka 2D*. Wybór tematów projektów.
+  Prezentacja i wybór tematów projektów.
 * **16 maja 2018**.
-  Mini-projekt *Dynablaster*.
+  Mini-projekt *Dynablaster*. Wskazówki dotyczące planowania projektu.
 * **23 maja 2018**.
-  Omówienie projektów projektów (indywidualnie).
+  Omówienie planów projektów (indywidualnie).
 * **30 maja 2018**.
   Przegląd wstępnych implementacji projektów (indywidualnie).
 * **6 czerwca 2018**.
