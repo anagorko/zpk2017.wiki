@@ -5,11 +5,11 @@
 * **28 lutego 2018**. 
   Klasy i obiekty. Kapsułkowanie. Konstruktory.
 * **7 marca 2018**. 
-  Argument funkcji. Strumienie. Operatory. Klasy i funkcje zaprzyjaźnione.
+  Przekazywanie argumentu funkcji. Modyfikator `const`. Strumienie. Operatory. Klasy i funkcje zaprzyjaźnione.
 * **14 marca 2018**. 
-  Wskaźniki. Sterta i stos. Żywot zmiennej lokalnej. Operatory `new` i `delete`. Destruktor.
+  Klasy `string` i `vector`. Obsługa plików. Sygnatura, deklaracja, definicja. Pliki nagłówkowe.
 * **21 marca 2018**. 
-  Klasy `string` i `vector`. Obsługa plików. Modyfikator `const`. Sygnatura, deklaracja, definicja. Pliki nagłówkowe.
+  Wskaźniki. Sterta i stos. Żywot zmiennej lokalnej. Operatory `new` i `delete`. Destruktor.
 * **28 marca 2018**. 
   Dziedziczenie. Abstrakcyjne klasy bazowe. Polimorfizm.
 * **4 kwietnia 2018**.
