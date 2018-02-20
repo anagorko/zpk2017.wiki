@@ -1,7 +1,7 @@
 # Tematy zajęć
 
 * **21 lutego 2018**. 
-  Sprawy organizacyjne. Wymagania wstępne (programowanie w C).
+  Sprawy organizacyjne. Wymagania wstępne (co trzeba już umieć).
 * **28 lutego 2018**. 
   Klasy i obiekty. Kapsułkowanie. Konstruktory.
 * **7 marca 2018**. 
