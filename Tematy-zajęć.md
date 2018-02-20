@@ -9,7 +9,7 @@
 * **14 marca 2018**. 
   Klasy `string` i `vector`. Obsługa plików. Sygnatura, deklaracja, definicja. Pliki nagłówkowe.
 * **21 marca 2018**. 
-  Wskaźniki. Sterta i stos. Żywot zmiennej lokalnej. Operatory `new` i `delete`. Destruktor.
+  Wskaźniki. Sterta i stos. Żywot zmiennej lokalnej. Zmienne globalne, pola statyczne. Operatory `new` i `delete`. Destruktor.
 * **28 marca 2018**. 
   Dziedziczenie. Abstrakcyjne klasy bazowe. Polimorfizm.
 * **4 kwietnia 2018**.
