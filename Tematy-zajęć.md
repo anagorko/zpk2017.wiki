@@ -3,9 +3,9 @@
 * **21 lutego 2018**. 
   Sprawy organizacyjne. Wymagania wstępne (co trzeba już umieć) i krótki kurs wyrównawczy.
 * **28 lutego 2018**. 
-  Klasy i obiekty. Kapsułkowanie. Konstruktory.
+  Klasy i obiekty. Kapsułkowanie. Konstruktory. Paradygmat programowania obiektowego.
 * **7 marca 2018**. 
-  Przekazywanie argumentu funkcji. Modyfikator `const`. Strumienie. Operatory. Klasy i funkcje zaprzyjaźnione.
+  Sposoby przekazywania argumentu funkcji. Modyfikator `const`. Strumienie. Operatory. Klasy i funkcje zaprzyjaźnione.
 * **14 marca 2018**. 
   Klasy `string` i `vector`. Obsługa plików. Sygnatura, deklaracja, definicja. Pliki nagłówkowe.
 * **21 marca 2018**. 
