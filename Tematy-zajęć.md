@@ -21,9 +21,9 @@
 * **25 kwietnia 2018**.
   Anatomia kolejki zdarzeń: mini-projekt *Fizyka 2D*. 
 * **9 maja 2018**.
-  Prezentacja i wybór tematów projektów.
+  Prezentacja tematów projektów.
 * **16 maja 2018**.
-  Mini-projekt *Dynablaster*. Wskazówki dotyczące planowania projektu.
+  Mini-projekt *Dynablaster*. Wybór tematu projektu. Wskazówki dotyczące planowania projektu.
 * **23 maja 2018**.
   Omówienie planów projektów (indywidualnie).
 * **30 maja 2018**.
