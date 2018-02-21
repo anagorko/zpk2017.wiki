@@ -30,3 +30,8 @@ Zakładam znajomość materiału z pięciu pierwszych rozdziałów "Symfonii C++
         obliczającą największą liczbę w tablicy t mniejszą od m.
 * [[Ostatnia cyfra|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/ost/]]:
         przepełnianie zakresu, obliczenia modulo 10, jak można wykorzystać cykl w ciągu ostatnich cyfr?
+
+### Zadanie
+
+1. Rozwiązać zadanie <strong>Liczby pierwsze</strong> i przetestować rozwiązanie w serwisie MAIN2.
+1. Umieścić rozwiązanie w [[odpowiednim katalogu w repozytorium|Organizacja repozytorium]].
