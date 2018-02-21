@@ -1,1 +1,2 @@
-Welcome to the zpk2017 wiki!
+Odnośniki do materiałów znajdą Państwo na prawo od tego zdania.
+
