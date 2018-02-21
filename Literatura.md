@@ -17,10 +17,3 @@
 
   * [Symfonia] 5.4, 5.5, 3.9, 29.1 - 29.7, 29.11, 12, 26.1 - 26.9
   * [C++ Operator Overloading Guidelines](http://courses.cms.caltech.edu/cs11/material/cpp/donnie/cpp-ops.html)
-
-* **14 marca 2018**. 
-
-  * (vector - do uzupełnienia)
-  * [Symfonia] 11, 29.14, 29.16, 10.12
-
-
