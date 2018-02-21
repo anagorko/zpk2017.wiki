@@ -3,11 +3,9 @@
 ## 21 lutego 2018. 
 ### Sprawy organizacyjne. 
 
-* Cel zajęć
-* Zasady zaliczenia i kryteria oceny
-* Zakres i rozkład materiału
-* Literatura
-
+* [[Zasady zaliczenia|zasady-zaliczenia]]
+* [[Rozkład materiału|tematy-zajęć]]
+* [[Literatura|literatura]]
 * Konfiguracja kont (github, MAIN2)
 
 ### Wymagania wstępne (co trzeba już umieć) i krótki kurs wyrównawczy.
