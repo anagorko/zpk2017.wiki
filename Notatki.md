@@ -1,4 +1,4 @@
-# Notatki z zajęć
+# Notatki do zajęć
 
 ## 21 lutego 2018. 
 ### Sprawy organizacyjne. 
