@@ -10,6 +10,7 @@
 
 ### Wymagania wstępne (co trzeba już umieć) i krótki kurs wyrównawczy.
 
+* [[Stół*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/sto/]] (zaokrąglanie w dół, zaokrąglanie w górę)
 * [[Silnia|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/sil/]]:
         układ dwójkowy, zakresy typów całkowitoliczbowych, [[przekroczenie zakresu|https://www.ima.umn.edu/~arnold/disasters/ariane.html]]
 * [[Na przemian|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/nap/]]:
