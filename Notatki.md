@@ -197,7 +197,7 @@ Point Line::intersection(Line l)
 
 Zaimplementuj metody klasy `Circle` i za jej pomocą rozwiąż zadanie nr 2.
 
-Być może będziesz chciał/chciała rozszerzyć klasę `Line` o konstruktor tworzący prostą prostopadłą do danej przechądzącą przez zadany punkt.
+Być może będziesz chciał/chciała rozszerzyć klasę `Line` o konstruktor tworzący prostą prostopadłą do danej przechodzącą przez zadany punkt.
 
 ## 21 lutego 2018. 
 ### Sprawy organizacyjne. 
