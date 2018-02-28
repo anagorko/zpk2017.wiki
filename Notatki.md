@@ -16,8 +16,11 @@ Naszym celem jest utworzenie klas, które mogą reprezentować podstawowe obiekt
 
 #### Krok 1. Plan.
 
-* Jakiego typu dane chcemy reprezentować? (jasne: punkty, proste, okręgi; coś jeszcze?)
+* Jakiego typu dane chcemy reprezentować? (jasne: punkty, proste, okręgi; coś jeszcze? odcinki, ...?)
 * Jakie chcemy wykonać operacje?
+  * punkty: definiowanie punktu, odległość pomiędzy punktami, środek odcinka
+  * proste: definiowanie (za pomocą równania, dwóch punktów, ...), wyznaczanie punktu przecięcia z inną prostą
+  * okręgi: definiowanie (trzy punkty, promień i środek, ...), wyznaczanie środka, promienia, równania
 
 #### Krok 2. Interfejsy klas
 
