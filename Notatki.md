@@ -24,6 +24,48 @@ Naszym celem jest utworzenie klas, które mogą reprezentować podstawowe obiekt
 
 #### Krok 2. Interfejsy klas
 
+```c++
+class Point
+{
+public:
+	Point(float, float);	// tworzymy punkt o zadanych współrzędnych
+	Point(Point, Point);	// tworzymy punkt na środku pomiędzy dwoma innymi
+
+	float dist(Point);	// obliczamy odległość od drugiego punktu
+
+	float getX();
+	float getY();
+
+	void setX(float);
+	void setY(float);
+};
+
+// możliwa alternatywa:
+Point mid_point(Point, Point);
+
+class Line
+{
+public:
+	Line(float, float, float);
+	Line(Point, Point);
+
+	Point intersection(Line l);
+};
+
+class Circle
+{
+public:
+	Circle(Point, Point, Point);
+	Circle(Point, float);
+
+	Point getCenter();
+	float getRadius();
+	string getEquation();
+};
+```
+
+Jak za pomocą tych klas możemy rozwiązać pierwsze zadanie?
+
 #### Krok 3. Implementacja
 
 ### Zadanie
