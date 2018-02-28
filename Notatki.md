@@ -65,9 +65,38 @@ public:
 };
 ```
 
-Jak za pomocą tych klas możemy rozwiązać pierwsze zadanie?
+Jak za pomocą tych klas możemy rozwiązać pierwsze zadanie? Spodziewamy się, że zadziała np. następujący kod:
+
+```c++
+int main()
+{
+	Line k(2,-3,4);
+	Line l(1,1,-10);
+	Point X(0,0);
+	Point Y(-1,5);
+	Line m(X,Y);
+
+	Point A = k.intersection(l);
+	Point B = l.intersection(m);
+	Point C = m.intersection(k);
+
+	Point Bp(A,C);	// srodek boku AC
+	Point Ap(B,C);
+
+	Line sb(B,Bp);	// srodkowa z wierzcholka B
+	Line sa(A,Ap);
+
+	Point S = sa.intersection(sb);
+
+	cout << "S(" << S.getX() << "," << S.getY() << ")" << endl;
+
+	return 0;
+}
+```
 
 #### Krok 3. Implementacja
+
+Specyfikacja może zawierać pewne luki - była pisana na sucho. Zapełnimy je podczas implementacji.
 
 ### Zadanie
 
