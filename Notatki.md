@@ -4,7 +4,7 @@
 
 ### Klasy i obiekty. Kapsułkowanie. Konstruktory.
 
-* Klasy i obiekty - prezentacja.
+* Klasy i obiekty - [prezentacja](https://github.com/anagorko/zpk2017/blob/master/z2/obiekty.pdf).
 
 ### Przykład - punkty, proste, okręgi
 
