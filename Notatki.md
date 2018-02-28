@@ -1,5 +1,32 @@
 # Notatki do zajęć
 
+## 28 lutego 2018.
+
+### Klasy i obiekty. Kapsułkowanie. Konstruktory.
+
+* Klasy i obiekty - prezentacja.
+
+### Przykład - punkty, proste, okręgi
+
+Naszym celem jest utworzenie klas, które mogą reprezentować podstawowe obiekty płaskiej geometrii analitycznej i za pomocą których można rozwiązać proste zadania rachunkowe, takie jak dwa zadania podane poniżej.
+
+> **1.** Dane są proste k, l, m. Wyznacz środek ciężkości trójkąta, którego boki zawarte są w tych prostych.
+
+> **2.** Wyznacz środek i promień okręgu opisanego na tym trójkącie.
+
+#### Krok 1. Plan.
+
+* Jakiego typu dane chcemy reprezentować? (jasne: punkty, proste, okręgi; coś jeszcze?)
+* Jakie chcemy wykonać operacje?
+
+#### Krok 2. Interfejsy klas
+
+#### Krok 3. Implementacja
+
+### Zadanie
+
+Zaimplementuj metody klasy `Circle` i za jej pomocą rozwiąż zadanie nr 2.
+
 ## 21 lutego 2018. 
 ### Sprawy organizacyjne. 
 
