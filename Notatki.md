@@ -2,6 +2,40 @@
 
 ## 28 lutego 2018.
 
+### Na początek - motywacja
+
+Zadanie i jego rozwiązanie (niepełne).
+
+> **1.** Dane są proste k, l, m. Wyznacz środek ciężkości trójkąta, którego boki zawarte są w tych prostych.
+> Prosta k zadana jest równaniem `2x-3y+4=0`, prosta l zadana jest równaniem `y = -x + 10`, prosta m przechodzi przez punkty `(0,0)` i `(-1,5)`.
+
+```c++
+int main()
+{
+	Line k(2,-3,4);
+	Line l(1,1,-10);
+	Point X(0,0);
+	Point Y(-1,5);
+	Line m(X,Y);
+
+	Point A = k.intersection(l);
+	Point B = l.intersection(m);
+	Point C = m.intersection(k);
+
+	Point Bp(A,C);	// srodek boku AC
+	Point Ap(B,C);
+
+	Line sb(B,Bp);	// srodkowa z wierzcholka B
+	Line sa(A,Ap);
+
+	Point S = sa.intersection(sb);
+
+	cout << "S(" << S.getX() << "," << S.getY() << ")" << endl;
+
+	return 0;
+}
+```
+
 ### Klasy i obiekty. Kapsułkowanie. Konstruktory.
 
 * Klasy i obiekty - [prezentacja](https://github.com/anagorko/zpk2017/blob/master/z2/obiekty.pdf).
