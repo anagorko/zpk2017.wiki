@@ -135,6 +135,13 @@ float Point::dist(Point B)
 ```
 
 Jak widać definicje metod można zawrzeć w deklaracji klasy, ale nie trzeba tego robić.Implementacja metody wymaga ponazywania arumentów.
+
+Kilka uwag:
+
+* Dlaczego używamy zmiennej `_x`?
+* Dlaczego `B.x` działa w implementacji metody `dist`? `x` jest prywatnym polem obiektu `B`.
+* Czy nie lepiej byłoby użyć `B.getX()`?
+
 ### Zadanie
 
 Zaimplementuj metody klasy `Circle` i za jej pomocą rozwiąż zadanie nr 2.
