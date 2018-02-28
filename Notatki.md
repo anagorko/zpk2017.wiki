@@ -98,6 +98,43 @@ int main()
 
 Specyfikacja może zawierać pewne luki - była pisana na sucho. Zapełnimy je podczas implementacji.
 
+Implementacja klasy `Point` nie nastręcza trudności:
+
+```c++
+#include<math.h>
+
+class Point
+{
+	float x,y;
+
+public:
+	// tworzymy punkt o zadanych współrzędnych
+	Point(float x, float y) {
+		setX(x);
+		setY(y);
+	}
+	// tworzymy punkt na środku pomiędzy dwoma innymi
+	Point(Point A, Point B) {
+		x = (A.getX() + B.getX()) / 2;
+		y = (A.getY() + B.getY()) / 2;
+	}
+
+	float dist(Point);	// obliczamy odległość od drugiego punktu
+
+	float getX() { return x; }
+	float getY() { return y; }
+
+	void setX(float _x) { x = _x; }
+	void setY(float _y) { y = _y; }
+};
+
+float Point::dist(Point B) 
+{
+	return sqrt((x-B.x)*(x-B.x) + (y-B.y)*(y-B.y));
+}
+```
+
+Jak widać definicje metod można zawrzeć w deklaracji klasy, ale nie trzeba tego robić.Implementacja metody wymaga ponazywania arumentów.
 ### Zadanie
 
 Zaimplementuj metody klasy `Circle` i za jej pomocą rozwiąż zadanie nr 2.
