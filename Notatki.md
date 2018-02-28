@@ -11,6 +11,7 @@
 Naszym celem jest utworzenie klas, które mogą reprezentować podstawowe obiekty płaskiej geometrii analitycznej i za pomocą których można rozwiązać proste zadania rachunkowe, takie jak dwa zadania podane poniżej.
 
 > **1.** Dane są proste k, l, m. Wyznacz środek ciężkości trójkąta, którego boki zawarte są w tych prostych.
+> Prosta l zadana jest równaniem `2x-3y+4=0`, prosta k zadana jest równaniem `y = -x + 10`, prosta m przechodzi przez punkty `(0,0)` i `(-1,5)`.
 
 > **2.** Wyznacz środek i promień okręgu opisanego na tym trójkącie.
 
