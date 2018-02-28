@@ -142,6 +142,57 @@ Kilka uwag:
 * Dlaczego `B.x` działa w implementacji metody `dist`? `x` jest prywatnym polem obiektu `B`.
 * Czy nie lepiej byłoby użyć `B.getX()`?
 
+Implementacja metod klasy Line wymaga przypomnienia sobie kilku wzorów z liceum.
+
+```c++
+class Line
+{
+	float A,B,C;
+
+public:
+	Line(float _A, float _B, float _C) : A(_A), B(_B), C(_C) {}
+	// użyliśmy tu listy inicjalizacyjnej
+
+	Line(Point, Point);
+
+	Point intersection(Line l);
+};
+
+Line::Line(Point P, Point Q)
+{
+	float ux = P.getX() - Q.getX();
+	float uy = P.getY() - Q.getY();
+
+	A = -uy;
+	B = ux;		// współczynniki tworzą wektor prostopadły do wektora PQ
+
+	C = -(A * P.getX() + B * P.getY()); // dobieramy C tak, by punkt P leżał na prostej
+}
+
+Point Line::intersection(Line l)
+{
+	// wyznacznik macierzy
+	// A B
+	// l.A l.B
+
+	float W = A * l.B - B * l.A;
+
+	// wyznacznik macierzy
+	// -C B
+	// -l.C l.B
+	float Wx = -C*l.B + l.C*B;
+
+	// wyznacznik macierzy
+	// A -C
+	// l.A -l.C
+	float Wy = -A*l.C + C*l.A;
+
+	// co, gdy W == 0?
+	// (zwracamy nienazwany obiekt)
+	return Point(Wx/W, Wy/W);
+}
+```
+
 ### Zadanie
 
 Zaimplementuj metody klasy `Circle` i za jej pomocą rozwiąż zadanie nr 2.
