@@ -8,25 +8,11 @@
 // DODANE - tworzy prostą równoległą do danej i przechodzącą przez dany punkt
 Line::Line(Line l, Point P) // DODANE
 {
-	A = l.-B;
+	A = -l.B;
 	B = l.A;	// kierunek prostopadły
 
 	C = -(A*P.getX()+B*P.getY()); // punkt P leży na prostej
 }
-
-class Circle
-{
-	Point S; // DODANE - środek
-	float r; // DODANE - promień
-
-public:
-	Circle(Point, Point, Point);
-	Circle(Point, float);
-
-	Point getCenter();
-	float getRadius();
-	string getEquation();
-};
 
 // DODANE - implementacja metod klasy Circle
 Circle::Circle(Point A, Point B, Point C)
@@ -39,18 +25,18 @@ Circle::Circle(Point A, Point B, Point C)
 
 	S = SAB.intersection(SBC); // srodek - punkt przeciecia symetralnych
 
-	R = S.dist(A); // promien - odleglosc srodka od wierzcholka
+	r = S.dist(A); // promien - odleglosc srodka od wierzcholka
 }
 
 Circle::Circle(Point _S, float _r)
 {
 	S=_S; r=_r;
 }
-Point getCenter()
+Point Circle::getCenter()
 {
 	return S;
 }
-float getRadius()
+float Circle::getRadius()
 {
 	return r;
 }
