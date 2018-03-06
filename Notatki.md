@@ -4,7 +4,57 @@
 
 ### Implementacja klasy `Circle`
 
-`...`
+```c++
+// DODANE - tworzy prostą równoległą do danej i przechodzącą przez dany punkt
+Line::Line(Line l, Point P) // DODANE
+{
+	A = l.-B;
+	B = l.A;	// kierunek prostopadły
+
+	C = -(A*P.getX()+B*P.getY()); // punkt P leży na prostej
+}
+
+class Circle
+{
+	Point S; // DODANE - środek
+	float r; // DODANE - promień
+
+public:
+	Circle(Point, Point, Point);
+	Circle(Point, float);
+
+	Point getCenter();
+	float getRadius();
+	string getEquation();
+};
+
+// DODANE - implementacja metod klasy Circle
+Circle::Circle(Point A, Point B, Point C)
+{
+	Point Cp = Point(A,B);
+	Point Ap = Point(B,C); // srodki bokow
+
+	Line SAB = Line(Line(A,B),Cp); // symetralna boku AB
+	Line SBC = Line(Line(B,C),Ap); // symetralna boku BC
+
+	S = SAB.intersection(SBC); // srodek - punkt przeciecia symetralnych
+
+	R = S.dist(A); // promien - odleglosc srodka od wierzcholka
+}
+
+Circle::Circle(Point _S, float _r)
+{
+	S=_S; r=_r;
+}
+Point getCenter()
+{
+	return S;
+}
+float getRadius()
+{
+	return r;
+}
+```
 
 ### Zmienne - zasięg, przekazywanie argumentu funkcji przez zmienną i przez wartość
 
