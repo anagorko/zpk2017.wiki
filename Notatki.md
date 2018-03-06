@@ -219,6 +219,46 @@ int main(int argc, char* argv[])
 
 `...`
 
+### Zadanie
+
+* [Operator Overloading Guidelines](http://courses.cms.caltech.edu/cs11/material/cpp/donnie/cpp-ops.html)
+
+Zaimplementuj metody klasy o następującym interfejsie, reprezentującej liczby wymierne
+
+```c++
+class Ulamek {
+  int l, m; // licznik , mianownik 
+public:
+  Ulamek ();
+  Ulamek(int _l, int _m);
+  Ulamek& operator+=(const Ulamek &w);
+  Ulamek operator+(const Ulamek &w);
+  friend ostream& operator<<(ostream& os, const Ulamek &w);
+};
+```
+
+Masz do zaimplementowania metody
+
+```c++
+Ulamek :: Ulamek ()
+Ulamek::Ulamek(int _l, int _m)
+Ulamek& Ulamek::operator+=(const Ulamek &w) 
+Ulamek Ulamek::operator+(const Ulamek &w) 
+ostream& operator <<(ostream& os, const Ulamek &w)
+```
+
+Klasa powinna być zaimplementowana tak, by efektem wykonania instrukcji
+
+```c++
+Ulamek a(3,8), b(1,8); cout << (a + b) << endl;
+```
+
+było
+
+```c++
+32 / 64
+```
+
 ## 28 lutego 2018.
 
 ### Na początek - motywacja
