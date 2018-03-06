@@ -5,7 +5,7 @@
 ### Implementacja klasy `Circle`
 
 ```c++
-// DODANE - tworzy prostą równoległą do danej i przechodzącą przez dany punkt
+// DODANE - tworzy prostą prostopadłą do danej i przechodzącą przez dany punkt
 Line::Line(Line l, Point P) // DODANE
 {
 	A = -l.B;
