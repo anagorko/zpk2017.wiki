@@ -2,6 +2,10 @@
 
 ## 7 marca 2018.
 
+### Implementacja klasy `Circle`
+
+`...`
+
 ### Zmienne - zasięg, przekazywanie argumentu funkcji przez zmienną i przez wartość
 
 `...`
