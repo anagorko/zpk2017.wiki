@@ -44,7 +44,27 @@ float Circle::getRadius()
 
 ### Zmienne - zasięg, przekazywanie argumentu funkcji przez zmienną i przez wartość
 
-`...`
+Omówimy znaczenie instrukcji
+```c++
+int a;
+```
+oraz funkcje
+```c++
+void swap(int a, int b)
+{
+    int c = a;
+    a = b;
+    b = c;
+}
+
+void swap(int &a, int &b)
+{
+    int c = a;
+    a = b;
+    b = c;
+}
+```
+
 
 ### Modyfikator `const`
 
