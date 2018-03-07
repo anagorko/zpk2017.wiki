@@ -4,6 +4,8 @@
 
 ### Implementacja klasy `Circle`
 
+[Pełna implementacja jest zamieszczona w repozytorium](https://github.com/anagorko/zpk2017/blob/master/geom/geom.cpp)
+
 ```c++
 // DODANE - tworzy prostą prostopadłą do danej i przechodzącą przez dany punkt
 Line::Line(Line l, Point P) // DODANE
