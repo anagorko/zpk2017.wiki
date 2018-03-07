@@ -188,6 +188,53 @@ int main(int argc, char* argv[])
 }
 ```
 
+### Operatory
+
+* Operatory - notacja prefiksowa / infiksowa
+* [W C++ możemy definiować własne operatory](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Operators/Operator_Overloading)
+
+### Zadanie - przykład
+
+Zaimplementuj metody klasy o następującym interfejsie, reprezentującej liczby wymierne
+
+```c++
+class Ulamek {
+  int l, m; // licznik , mianownik 
+public:
+  Ulamek ();
+  Ulamek(int _l, int _m);
+  Ulamek& operator+=(const Ulamek &w);
+  Ulamek operator+(const Ulamek &w);
+  friend ostream& operator<<(ostream& os, const Ulamek &w);
+};
+```
+
+Masz do zaimplementowania metody
+
+```c++
+Ulamek :: Ulamek ()
+Ulamek::Ulamek(int _l, int _m)
+Ulamek& Ulamek::operator+=(const Ulamek &w) 
+Ulamek Ulamek::operator+(const Ulamek &w) 
+ostream& operator <<(ostream& os, const Ulamek &w)
+```
+
+Klasa powinna być zaimplementowana tak, by efektem wykonania instrukcji
+
+```c++
+Ulamek a(3,8), b(1,8); cout << (a + b) << endl;
+```
+
+było
+
+```c++
+32 / 64
+```
+
+Rozwiążemy wspólnie to zadanie.
+
+### Strumienie - ciąg dalszy
+
 ##### Odczytanie, modyfikacja i zapis z powrotem
 
 ```c++
@@ -271,50 +318,44 @@ int main(int argc, char* argv[])
 	return 0;
 }
 ```
-### Operatory
 
-`...`
+### Zadanie domowe
 
-### Zadanie
-
-* [Operator Overloading Guidelines](http://courses.cms.caltech.edu/cs11/material/cpp/donnie/cpp-ops.html)
-
-Zaimplementuj metody klasy o następującym interfejsie, reprezentującej liczby wymierne
+Zaimplementuj następujące operatory:
 
 ```c++
-class Ulamek {
-  int l, m; // licznik , mianownik 
-public:
-  Ulamek ();
-  Ulamek(int _l, int _m);
-  Ulamek& operator+=(const Ulamek &w);
-  Ulamek operator+(const Ulamek &w);
-  friend ostream& operator<<(ostream& os, const Ulamek &w);
-};
+Point Line::operator*(const Line &) const; // znajduje punkt przecięcia dwóch prostych
+bool Line::operator||(const Line &) const; // testuje równoległość dwóch prostych
+bool Line::operator==(const Line &) const; // sprawdza równość dwóch prostych
+ostream& operator<<(ostream&, const Point&);
 ```
 
-Masz do zaimplementowania metody
-
+tak, by następujący kod mógł posłużyć do rozwiązywania układów równań
 ```c++
-Ulamek :: Ulamek ()
-Ulamek::Ulamek(int _l, int _m)
-Ulamek& Ulamek::operator+=(const Ulamek &w) 
-Ulamek Ulamek::operator+(const Ulamek &w) 
-ostream& operator <<(ostream& os, const Ulamek &w)
+int main()
+{
+    float a,b,c;
+
+    cout << "Podaj współczynniki pierwszego równania (ax+by=c): ";
+    cin >> a >> b >> c;
+    Line k(a,b,-c);
+
+
+    cout << "Podaj współczynniki drugiego równania (ax+by=c): ";
+    cin >> a >> b >> c;
+
+    Line l(a,b,-c);
+
+    if (k == l) {
+      cout << "Istnieje nieskończenie wiele rozwiązań." << endl;
+    } else if (k || l) {
+      cout << "Układ jest sprzeczny." << endl;
+    } else {
+      cout << "Rozwiązanie układu to " << (k*l) << endl;
+    }
+    return 0;
+}
 ```
-
-Klasa powinna być zaimplementowana tak, by efektem wykonania instrukcji
-
-```c++
-Ulamek a(3,8), b(1,8); cout << (a + b) << endl;
-```
-
-było
-
-```c++
-32 / 64
-```
-
 ## 28 lutego 2018.
 
 ### Na początek - motywacja
