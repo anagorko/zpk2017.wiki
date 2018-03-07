@@ -67,6 +67,44 @@ void swap(int &a, int &b)
 }
 ```
 
+Co wypisze poniższy program?
+
+```c++
+
+int a = 13;
+
+int g(int x)
+{
+    return a + x;
+}
+
+void f(int a, int &b)
+{
+    a = b + 7;
+    b = g(a);
+}
+
+int main()
+{
+    int a = 5, b = 7;
+
+    f(b,a);
+
+    cout << a << " " << b;
+    return 0;
+}
+```
+
+Jak działa poniższa funkcja? Jak wykona się wywołanie `cout << f(4)`?
+
+```c++
+int f(int n)
+{
+    if (n == 0) return 1;
+
+    return n * f(n-1);
+}
+```
 
 ### Modyfikator `const`
 
