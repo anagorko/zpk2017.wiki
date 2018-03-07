@@ -396,6 +396,9 @@ int main()
     return 0;
 }
 ```
+
+Dla osób chcących zgłębić temat - [What are the basic rules and idioms for operator overloading?](https://stackoverflow.com/questions/4421706/what-are-the-basic-rules-and-idioms-for-operator-overloading).
+
 ## 28 lutego 2018.
 
 ### Na początek - motywacja
