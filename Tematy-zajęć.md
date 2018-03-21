@@ -7,7 +7,7 @@
 * **7 marca 2018**. 
   Sposoby przekazywania argumentu funkcji. Modyfikator `const`. Strumienie. Operatory. Klasy i funkcje zaprzyjaźnione.
 * **14 marca 2018**. 
-  Klasy `string` i `vector`. Obsługa plików. Mini-projekt *Addressbook*.
+  Klasy `string` i `vector`. Obsługa plików. Mini-projekt *Adressbook*.
 * **21 marca 2018**. 
   Wskaźniki. Sterta i stos. Żywot zmiennej lokalnej. Zmienne globalne, pola statyczne. Operatory `new` i `delete`. Destruktor.
 * **28 marca 2018**. 
