@@ -5,7 +5,7 @@
 Tematem dzisiejszych zajęć są sprawy techniczne: czytanie i pisanie do pliku oraz klasy `vector` i `string`.
 
 * [Klasa `vector`](http://cpp0x.pl/kursy/Kurs-STL-C++/Kontener-tablicy-std-vector/119)
-* [Klasa `string`](http://cpp0x.pl/kursy/Kurs-C++/Biblioteka-string/319)
+* [Klasa `string`](https://www.cprogramming.com/tutorial/string.html)
 
 ### Operatory - mała powtórka
 
