@@ -1,5 +1,9 @@
 # Notatki do zajęć
 
+## 21 marca 2018
+
+Tematem dzisiejszych zajęć są sprawy techniczne: czytanie i pisanie do pliku; klasy `vector` i `string`; pliki '.h' oraz dyrektywa '#include'.
+
 ## 7 marca 2018.
 
 ### Implementacja klasy `Circle`
