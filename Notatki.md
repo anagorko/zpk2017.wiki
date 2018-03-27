@@ -1,5 +1,83 @@
 # Notatki do zajęć
 
+## 28 marca 2018
+
+* sterta i stos
+* zmienne lokalne, pamięć alokowana i zwalniana dynamicznie; `new` i `delete`
+* wskaźniki, dereferencja
+
+### Struktura danych - stos
+
+```c++
+class Stack
+{
+    class Element
+    {
+        public:
+            Element* prev;
+            float value;
+    };
+
+    Element* t;
+    
+public:
+    Stack();    // inicjalizuje pusty stos
+    ~Stack();   // kasuje wszystkie elementy
+    
+    void pop();   // kasuje gorny element stosu
+    float top();  // zwraca wartosc na gorze stosu
+    
+    bool empty();     // true = stos jest pusty
+    void push(float); // umieszcza wartosc na wierzcholku stosu
+};
+```
+
+### Zastosowanie stosu - kalkulator
+
+Kalkulator działa w notacji *prefiksowej*, zwanej też *odwrotną notacją polską*.
+
+```c++
+#include<stdlib.h>
+
+int main()
+{
+    Stack s;
+    
+    while (!cin.eof()) {
+        string token;
+        cin >> token;
+        
+        if (token == "+") {
+            float l, r;
+            
+            r = s.top(); s.pop();
+            l = s.top(); s.pop();
+            
+            s.push(l + r);
+        } else if (token == "*") {
+            float l, r;
+            
+            r = s.top(); s.pop();
+            l = s.top(); s.pop();
+            
+            s.push(l * r);
+        } else if (token == "=") {
+            cout << s.top() << endl;
+        } else {
+            s.push(atof(token.c_str()));
+        }
+    }
+}
+```
+
+Test przykładowy: po wpisaniu z konsoli
+
+> 2 3 + 4 * =
+
+program powinien wypisać
+
+> 20
+
 ## 21 marca 2018
 
 Tematem dzisiejszych zajęć są sprawy techniczne: czytanie i pisanie do pliku oraz klasy `vector` i `string`.
