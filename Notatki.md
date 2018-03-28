@@ -78,6 +78,10 @@ program powinien wypisać
 
 > 20
 
+### Bonus
+
+[Czy wskaźniki są łaciną i greką informatyki?](http://local.joelonsoftware.com/wiki/Niebezpieczne_Java-Szko%C5%82y)
+
 ## 21 marca 2018
 
 Tematem dzisiejszych zajęć są sprawy techniczne: czytanie i pisanie do pliku oraz klasy `vector` i `string`.
