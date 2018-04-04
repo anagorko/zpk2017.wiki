@@ -177,7 +177,7 @@ Powyższy kod zakłada, że dla klas Point i Square został zaimplementowany ope
 
 ### Zadanie
 
-Dopisz do pliku `figures.cpp` klasy Circle i Line implementujące interfejs Figure tak, by kod kompilował się z następującą funkcją `main`.
+Dopisz do pliku [`figures.cpp`](https://github.com/anagorko/zpk2017/blob/master/abc/figures.cpp) klasy Circle i Line implementujące interfejs Figure tak, by kod kompilował się z następującą funkcją `main`.
 
 ```c++
 int main(int argc, char ** argv)
