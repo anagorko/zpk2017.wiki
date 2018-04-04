@@ -4,6 +4,8 @@
 
 ### Stos - implementacja
 
+Rozwiązanie zadania z poprzednich zajęć. Kod wraz z "kalkulatorem" można [znaleźć w repozytorium](https://github.com/anagorko/zpk2017/blob/master/stack/stack.cpp).
+
 ```c++
 class Stack
 {
