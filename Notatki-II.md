@@ -80,7 +80,7 @@ public:
 class B : public A
 {
 public:
-    virtual void q() { cout << "funkcja q() z klasy B" << endl; }
+    void q() { cout << "funkcja q() z klasy B" << endl; }
 };
 
 int main()
