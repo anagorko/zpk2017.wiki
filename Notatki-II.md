@@ -83,7 +83,7 @@ public:
     virtual void q() { cout << "funkcja q() z klasy B" << endl; }
 };
 
-int main(int argc, char ** argv)
+int main()
 {
     B b;
     b.p();
@@ -113,7 +113,7 @@ public:
     void p() { cout << "funkcja p() z klasy C" << endl; }
 };
 
-int main(int argc, char ** argv)
+int main()
 {
     A a;
 
