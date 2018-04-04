@@ -348,21 +348,21 @@ Zaimplementuj metody poniższej klasy
 ```c++
 class Polynomial
 {
-    vector<double> a;
+    vector<double> a;  // wektor współczynników
       
 public:
-    Polynomial();
+    Polynomial(); // tworzy wielomian zerowy
 
-    double getA(int) const;
-    void setA(int, double);
+    double getA(int n) const;   // metoda zwracająca współczynnik przy x^n
+    void setA(int, double);     // metoda ustawiająca współczynnik przy x^n
     
-    int deg() const;
+    int deg() const;  // zwraca stopień wielomianu
     
     Polynomial& operator+=(const Polynomial &q);
-    const Polynomial operator+(const Polynomial &q) const;
+    const Polynomial operator+(const Polynomial &q) const;  // dodawanie wielomianów
 
     Polynomial& operator*=(const Polynomial &q);
-    const Polynomial operator*(const Polynomial &q) const;
+    const Polynomial operator*(const Polynomial &q) const;  // mnożenie wielomianów
 
     Polynomial& operator-=(const Polynomial &q);
     const Polynomial operator-(const Polynomial &q) const;
@@ -370,12 +370,8 @@ public:
     bool operator==(const Polynomial &q) const;
     bool operator!=(const Polynomial &q) const;
 
-    double v(double x) const;
-    
     friend ostream& operator<<(ostream&, const Polynomial&);        
 };
-
-void div(const Polynomial &W, const Polynomial &P, Polynomial &Q, Polynomial &R);
 
 int main()
 {
