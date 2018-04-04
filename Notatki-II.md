@@ -26,6 +26,44 @@ public:
     bool empty();     // true = stos jest pusty
     void push(float); // umieszcza wartosc na wierzcholku stosu
 };
+
+Stack::Stack() 
+{
+    t = NULL;
+}
+
+Stack::~Stack()
+{
+    while (!empty()) pop();
+}
+
+void Stack::pop()
+{
+    if (empty()) return;
+
+    Element* p = t -> prev;
+    delete t;
+    t = p;
+}
+
+float Stack::top()
+{
+    return t -> value;
+}
+
+bool Stack::empty()
+{
+    return t == NULL;
+}
+
+void Stack::push(float v)
+{
+    Element* p = t;
+    t = new Element;
+
+    t -> value = v;
+    t -> prev = p;
+}
 ```
 
 
