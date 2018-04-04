@@ -68,6 +68,74 @@ void Stack::push(float v)
 }
 ```
 
+### Dziedziczenie
+
+```c++
+class A
+{
+public:
+    void p() { cout << "funkcja p() z klasy A" << endl; }
+};
+
+class B : public A
+{
+public:
+    virtual void q() { cout << "funkcja q() z klasy B" << endl; }
+};
+
+int main(int argc, char ** argv)
+{
+    B b;
+    b.p();
+    b.q();
+}
+```
+
+### Polimorfizm
+
+```c++
+class A
+{
+public:
+    void p() { cout << "funkcja p() z klasy A" << endl; }
+    virtual void q() { cout << "funkcja q() z klasy A" << endl; }
+};
+
+class B : public A
+{
+public:
+    virtual void q() { cout << "funkcja q() z klasy B" << endl; }
+};
+
+class C : public A
+{
+public:
+    void p() { cout << "funkcja p() z klasy C" << endl; }
+};
+
+int main(int argc, char ** argv)
+{
+    A a;
+
+    a.p();
+    a.q();
+
+    A* b = new B;
+
+    b -> p();
+    b -> q();
+
+    A* c = new C;
+
+    c -> p();
+    c -> q();
+
+    C* c2 = static_cast<C*>(c);
+
+    c2 -> p();
+    c2 -> q();
+}
+```
 
 ### ABC - Abstract Base Class (interfejs, abstrakcyjna klasa bazowa)
 
