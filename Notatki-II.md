@@ -4,8 +4,29 @@
 
 ### Wyszukiwanie binarne
 
-Wyjaśnienie działania algorytmu podczas zajęć. 
-Zadania - [na dole strony](http://main2.edu.pl/main2/courses/show/7/5/)
+Wyjaśnienie działania algorytmu podczas zajęć. Dodatkowe informacje [można znaleźć na stronie MAIN2](http://main2.edu.pl/main2/courses/show/7/5/).
+
+**1.** Napisz funkcję implementującą wyszukiwanie elementu o zadanej wartości w danym wektorze.
+
+```c++
+int binary_search(vector<int> &w, int a);
+
+// zwraca indeks elementu a w wektorze w lub -1 jeżeli nie ma tego elementu
+// wektor w jest uporządkowany w kolejności rosnącej
+```
+
+**2.** Napisz funkcję zliczającą liczbę wystąpień elementu `a` w wektorze `w`.
+
+```c++
+int number_of(vector<int> &w, int a);
+
+// zwraca liczbę wystąpień elementu a w wektorze w (0 jeżeli nie ma tego elementu)
+// wektor w jest uporządkowany w kolejności rosnącej
+```
+
+**3.** Zadanie [Akcelerator](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/)
+
+**4.** Zadanie [Zagadka Nicolo Tartaglii](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/tar/)
 
 ### Sortowanie
 
