@@ -2,6 +2,11 @@
 
 ## 11 kwietnia 2018
 
+###
+
+* Rekurencja vs iteracja
+* Złożoność obliczeniowa
+
 ### Wyszukiwanie binarne
 
 Wyjaśnienie działania algorytmu podczas zajęć. Dodatkowe informacje [można znaleźć na stronie MAIN2](http://main2.edu.pl/main2/courses/show/7/5/).
@@ -110,6 +115,31 @@ int main()
 ```
 
 ### Algorytm Euklidesa
+
+Algorytm oparty na wzorach
+```
+NWD(a, b) = NWD(a, b - a)
+
+NWD(a, 0) = a
+
+NWD(a, b) = NWD(a, b % a)
+```
+
+**1.** Zaimplementuj algorytm Euklidesa w wersji iteracyjnej. Napisz funkcję
+
+```c++
+int nwd(int a, int b);
+```
+
+obliczającą największy wspólny dzielnik w pętli. Złożoność algorytmu powinna być logarytmiczna.
+
+**2.** Zaimplementuj algorytm Euklidesa w wersji reukrencyjnej. Napisz funkcję
+
+```c++
+int nwd(int a, int b);
+```
+
+obliczającą największy wspólny dzielnik rekurencyjnie wywołując samą siebie. Złożoność algorytmu powinna być logarytmiczna.
 
 ## 4 kwietnia 2018
 
