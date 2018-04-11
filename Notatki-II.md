@@ -2,7 +2,7 @@
 
 ## 11 kwietnia 2018
 
-###
+### Wstęp
 
 * Rekurencja vs iteracja
 * Złożoność obliczeniowa
