@@ -47,6 +47,7 @@ Napisz implementacje algorytmów sortowania bąbelkowego i przez scalanie, imple
 #include <iostream>
 #include <chrono>
 #include <cstdio>
+#include <stdlib.h>
 using namespace std;
 
 void swap(int &a, int &b)
