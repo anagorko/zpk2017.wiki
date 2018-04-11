@@ -11,7 +11,7 @@
 
 Wyjaśnienie działania algorytmu podczas zajęć. Dodatkowe informacje [można znaleźć na stronie MAIN2](http://main2.edu.pl/main2/courses/show/7/5/).
 
-**1.** Napisz funkcję implementującą wyszukiwanie elementu o zadanej wartości w danym wektorze.
+**Zadanie 1.** Napisz funkcję implementującą wyszukiwanie elementu o zadanej wartości w danym wektorze.
 
 ```c++
 int binary_search(vector<int> &w, int a);
@@ -20,7 +20,7 @@ int binary_search(vector<int> &w, int a);
 // wektor w jest uporządkowany w kolejności rosnącej
 ```
 
-**2.** Napisz funkcję zliczającą liczbę wystąpień elementu `a` w wektorze `w`.
+**Zadanie 2.** Napisz funkcję zliczającą liczbę wystąpień elementu `a` w wektorze `w`.
 
 ```c++
 int number_of(vector<int> &w, int a);
@@ -29,9 +29,9 @@ int number_of(vector<int> &w, int a);
 // wektor w jest uporządkowany w kolejności rosnącej
 ```
 
-**3.** Zadanie [Akcelerator](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/)
+**Zadanie 3.** Zadanie [Akcelerator](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/)
 
-**4.** Zadanie [Zagadka Nicolo Tartaglii](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/tar/)
+**Zadanie 4.** Zadanie [Zagadka Nicolo Tartaglii](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/tar/)
 
 ### Sortowanie
 
@@ -39,7 +39,7 @@ int number_of(vector<int> &w, int a);
 * Sortowanie szybkie (quick sort)
 * Sortowanie przez scalanie (merge sort)
 
-#### Zadanie
+**Zadanie 5.**
 
 Napisz implementacje algorytmów sortowania bąbelkowego i przez scalanie, implementując metody bubble_sort i merge_sort w poniższym programie.
 
@@ -125,7 +125,7 @@ NWD(a, 0) = a
 NWD(a, b) = NWD(a, b % a)
 ```
 
-**1.** Zaimplementuj algorytm Euklidesa w wersji iteracyjnej. Napisz funkcję
+**Zadanie 6.** Zaimplementuj algorytm Euklidesa w wersji iteracyjnej. Napisz funkcję
 
 ```c++
 int nwd(int a, int b);
@@ -133,7 +133,7 @@ int nwd(int a, int b);
 
 obliczającą największy wspólny dzielnik w pętli. Złożoność algorytmu powinna być logarytmiczna.
 
-**2.** Zaimplementuj algorytm Euklidesa w wersji reukrencyjnej. Napisz funkcję
+**Zadanie 7.** Zaimplementuj algorytm Euklidesa w wersji reukrencyjnej. Napisz funkcję
 
 ```c++
 int nwd(int a, int b);
