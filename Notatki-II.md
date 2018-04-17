@@ -5,6 +5,9 @@
 ### Biblioteka Allegro
 
 * [Instalacja i konfiguracja Allegro w Code::Blocks](https://raw.githubusercontent.com/anagorko/zpk2014/master/z7/allegro_codeblocks.pdf)
+* [First steps](https://github.com/anagorko/zpk2017/blob/master/allegro/first_steps.cpp)
+* Moduły biblioteki allegro
+  * [Allegro Primitives](https://www.allegro.cc/manual/5/primitives.html)
 
 ## 11 kwietnia 2018
 
