@@ -7,15 +7,15 @@
 * **7 marca 2018**. 
   Sposoby przekazywania argumentu funkcji. Modyfikator `const`. Strumienie. Operatory. Klasy i funkcje zaprzyjaźnione.
 * **14 marca 2018**. 
-  Klasy `string` i `vector`. Obsługa plików. Mini-projekt *Addressbook*.
+  (zajęcia odwołane)
 * **21 marca 2018**. 
-  Wskaźniki. Sterta i stos. Żywot zmiennej lokalnej. Zmienne globalne, pola statyczne. Operatory `new` i `delete`. Destruktor.
+  Klasy `string` i `vector`. Obsługa plików. Mini-projekt *Addressbook*.
 * **28 marca 2018**. 
-  Dziedziczenie. Abstrakcyjne klasy bazowe. Polimorfizm.
+  Wskaźniki. Sterta i stos. Żywot zmiennej lokalnej. Zmienne globalne, pola statyczne. Operatory `new` i `delete`. Destruktor.
 * **4 kwietnia 2018**.
-  Mini-projekt *Weight Calculator*.
+  Dziedziczenie. Abstrakcyjne klasy bazowe. Polimorfizm.
 * **11 kwietnia 2018**.
-  Rekurencja. Algorytmy: sortowanie bąbelkowe, przez scalanie i szybkie; wyszukiwanie binarne; algorytm Euklidesa; flood fill.
+  Rekurencja. Algorytmy: sortowanie bąbelkowe, przez scalanie i szybkie; wyszukiwanie binarne; algorytm Euklidesa.
 * **18 kwietnia 2018**.
   Programowanie grafiki: biblioteka Allegro (podstawy). 
 * **25 kwietnia 2018**.
