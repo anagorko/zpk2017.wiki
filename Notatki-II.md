@@ -7,8 +7,8 @@
 * [Instalacja i konfiguracja Allegro w Code::Blocks](https://raw.githubusercontent.com/anagorko/zpk2014/master/z7/allegro_codeblocks.pdf)
 * [First steps](https://github.com/anagorko/zpk2017/blob/master/allegro/first_steps.cpp)
 * Moduł [Allegro Primitives](https://www.allegro.cc/manual/5/primitives.html)
-* [Wyświetlanie czcionek]()
-* Moduł [Allegro Primitives](https://www.allegro.cc/manual/5/font.html)
+* [Wyświetlanie czcionek](https://github.com/anagorko/zpk2017/blob/master/allegro/font.cpp)
+* Moduł [Allegro Font](https://www.allegro.cc/manual/5/font.html)
 
 ## 11 kwietnia 2018
 
