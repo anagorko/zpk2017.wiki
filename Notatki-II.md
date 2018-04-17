@@ -10,7 +10,7 @@
 * [Wyświetlanie czcionek](https://github.com/anagorko/zpk2017/blob/master/allegro/font.cpp)
 * Moduł [Allegro Font](https://www.allegro.cc/manual/5/font.html)
 * Interakcja z użytkownikiem: [przycisk zamknięcia okna](https://github.com/anagorko/zpk2017/blob/master/allegro/close_window.cpp)
-* Interakcja z użytkownikiem: mysz
+* Interakcja z użytkownikiem: [mysz](https://github.com/anagorko/zpk2017/blob/master/allegro/mouse.cpp)
 * Interakcja z użytkownikiem: klawiatura
 * Timer
 * Łączymy wszystko razem: kolejka zdarzeń
