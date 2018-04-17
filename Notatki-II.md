@@ -9,6 +9,11 @@
 * Moduł [Allegro Primitives](https://www.allegro.cc/manual/5/primitives.html)
 * [Wyświetlanie czcionek](https://github.com/anagorko/zpk2017/blob/master/allegro/font.cpp)
 * Moduł [Allegro Font](https://www.allegro.cc/manual/5/font.html)
+* Interakcja z użytkownikiem: przycisk zamknięcia okna
+* Interakcja z użytkownikiem: mysz
+* Interakcja z użytkownikiem: klawiatura
+* Timer
+* Łączymy wszystko razem: kolejka zdarzeń
 
 ## 11 kwietnia 2018
 
