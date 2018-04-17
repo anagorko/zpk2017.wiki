@@ -2,6 +2,9 @@
 
 ## 18 kwietnia 2018
 
+### Biblioteka Allegro
+
+* [Instalacja i konfiguracja Allegro w Code::Blocks](https://raw.githubusercontent.com/anagorko/zpk2014/master/z7/allegro_codeblocks.pdf)
 
 ## 11 kwietnia 2018
 
