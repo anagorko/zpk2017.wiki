@@ -11,7 +11,7 @@
 * Moduł [Allegro Font](https://www.allegro.cc/manual/5/font.html)
 * Interakcja z użytkownikiem: [przycisk zamknięcia okna](https://github.com/anagorko/zpk2017/blob/master/allegro/close_window.cpp)
 * Interakcja z użytkownikiem: [mysz](https://github.com/anagorko/zpk2017/blob/master/allegro/mouse.cpp)
-* Łączymy wszystko razem: [kolejka zdarzeń](https://github.com/anagorko/zpk2017/blob/master/allegro/mouse.cpp)
+* Łączymy wszystko razem: [kolejka zdarzeń](https://github.com/anagorko/zpk2017/blob/master/allegro/kolejka_zdarzen.cpp)
 
 ## 11 kwietnia 2018
 
