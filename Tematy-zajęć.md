@@ -21,9 +21,9 @@
 * **25 kwietnia 2018**.
   Prezentacja tematów projektów.
 * **9 maja 2018**.
-  Anatomia kolejki zdarzeń: mini-projekt. 
+  Anatomia kolejki zdarzeń: mini-projekt. / Omówienie planów projektów (indywidualnie).
 * **16 maja 2018**.
-  Mini-projekt *Dynablaster*. Wybór tematu projektu. Wskazówki dotyczące planowania projektu.
+  Mini-projekt *Dynablaster*. Wybór tematu projektu. Wskazówki dotyczące planowania projektu. / Omówienie planów projektów (indywidualnie).
 * **23 maja 2018**.
   Omówienie planów projektów (indywidualnie).
 * **30 maja 2018**.
