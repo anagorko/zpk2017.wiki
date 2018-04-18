@@ -19,9 +19,9 @@
 * **18 kwietnia 2018**.
   Programowanie grafiki: biblioteka Allegro (podstawy). 
 * **25 kwietnia 2018**.
-  Anatomia kolejki zdarzeń: mini-projekt *Fizyka 2D*. 
-* **9 maja 2018**.
   Prezentacja tematów projektów.
+* **9 maja 2018**.
+  Anatomia kolejki zdarzeń: mini-projekt. 
 * **16 maja 2018**.
   Mini-projekt *Dynablaster*. Wybór tematu projektu. Wskazówki dotyczące planowania projektu.
 * **23 maja 2018**.
