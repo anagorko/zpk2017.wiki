@@ -1,5 +1,9 @@
 # Notatki do zajęć - część II
 
+## 25 kwietnia 2018
+
+### Projekty
+
 ## 18 kwietnia 2018
 
 ### Biblioteka Allegro
