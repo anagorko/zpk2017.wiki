@@ -13,6 +13,10 @@
   
     - [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
 
+* Traffic Simulator
+
+    - [[https://www.youtube.com/watch?v=iHzzSao6ypE]]
+
 * Fraktal Mandelbrota, IFS 
 
     - [Mandelbrot fractal zoom](https://www.youtube.com/watch?v=G_GBwuYuOOs)
