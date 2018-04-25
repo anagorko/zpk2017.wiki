@@ -19,6 +19,9 @@
     - [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqeM5c)
     - [Iterated Function System](https://www.youtube.com/watch?v=53AOzJsGizA)
 
+  * Piotr Sadura: fraktale Mandelbrota i Julii (zaimplementowane jako obiekty dziedziczace ze wspolnej klasy) wraz z interfejsem pozwalajacym na skalowanie i zapisywanie obrazu.
+
+
 * Wykresy funkcji 2D 
 
     - [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
