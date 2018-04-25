@@ -76,3 +76,7 @@
 * Side scroller
 
 * Frogger
+
+* Symulator WNE / Lemmings
+
+  Agnieszka Jarzębska (do ustalenia)
