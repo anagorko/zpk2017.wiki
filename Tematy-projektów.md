@@ -71,7 +71,7 @@
 
 * Tetris 
 
-    - [AI block battle](http://theaigames.com/competitions/ai-block-battle)
+- Szymon Lesiak, Wojciech Mazur: tetris dwuosobowy
 
 * Graph war 
 
