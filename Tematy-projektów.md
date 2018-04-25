@@ -5,6 +5,8 @@
     - [Symulator](http://www.bitstorm.org/gameoflife/)
     - [Inne zestawy reguł](http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/)
 
+  - Marek Sztyk, Robert Soczewica: rozbudowany interfejs + własny zestaw reguł
+
 * Mrówka Langtona 
 
     - [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
