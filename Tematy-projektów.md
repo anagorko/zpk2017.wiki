@@ -83,6 +83,6 @@
 
 * Frogger
 
-* Symulator WNE / Lemmings
+* Symulator WNE
 
   Agnieszka Jarzębska (do ustalenia)
