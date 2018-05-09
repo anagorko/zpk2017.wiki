@@ -6,6 +6,7 @@
     - [Inne zestawy reguł](http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/)
 
   - Marek Sztyk, Robert Soczewica: rozbudowany interfejs + własny zestaw reguł
+  - O. Voronkova: predefiniowana lista zestawów reguł; predefiniowana lista pozycji startowych; prosty edytor (możliwość zatrzymana/wznowienia symulacji i zmiany stanu komórki)
 
 * Mrówka Langtona 
 
@@ -40,7 +41,9 @@
 
 * Bryły w 3D 
 
-    - [Przykład](https://www.youtube.com/watch?v=DHPLn2fH2UI)
+  - [Przykład](https://www.youtube.com/watch?v=DHPLn2fH2UI)
+
+  - A. Głowacka
 
 * Bryły w 3D z przesłanianiem (2)
 
