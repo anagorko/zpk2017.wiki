@@ -11,6 +11,8 @@
 
     - [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
 
+    - K. Kleszcz (skalowane pole symulacji, edytor pozycji: kilka mrówek, zmiana koloru pola; dwa kolory)
+
 * Symulator fizyki 2D
   
     - [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
