@@ -7,6 +7,7 @@
 
   - Marek Sztyk, Robert Soczewica: rozbudowany interfejs + własny zestaw reguł
   - O. Voronkova: predefiniowana lista zestawów reguł; predefiniowana lista pozycji startowych; prosty edytor (możliwość zatrzymana/wznowienia symulacji i zmiany stanu komórki)
+  - K. Chyrowicz: Wire World
 
 * Mrówka Langtona 
 
@@ -93,3 +94,7 @@
 * Symulator WNE
 
   Agnieszka Jarzębska (do ustalenia)
+
+* Symulacja grawitacji
+
+  M. Walczyński
