@@ -50,6 +50,8 @@
 
     - j.w., ale bryły ze ścianami
 
+   - A. Boiko, V. Sukhovetskyi (bryły wypukłe, kolor ściany zależny od kąta, ściany z tyłu przesłonięte, możliwość skalowania i obracania; kilka różnych brył)
+
 * Flashcard Application
 
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
