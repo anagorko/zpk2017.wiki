@@ -79,7 +79,7 @@
 
 * Tower Defense 
 
-    * B. Kościug, C. Czerwiński
+    - B. Kościug, C. Czerwiński
 
 * Side scroller
 
