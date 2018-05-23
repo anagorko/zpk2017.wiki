@@ -137,9 +137,17 @@ Wstępne ustalenia (23.05): osobne klasy reprezentują gracza, stworki, pociski 
 
 Prototyp (23.05, C. Czerwiński): czytanie sceny z pliku; obiekty reprezentujące wieże, stworki, ataki; panel informacyjny z prawej strony ekranu; kierunek poruszania się po ścieżce zakodowany w pliku
 
-* Side scroller
+### Side scroller
 
-* Frogger
+#### Implementacje
+
+##### P. Raczkowski
+
+Wstępne ustalenia (23.05): klasy gracz, przeszkody, bonusy, powierzchnia
+
+### Frogger
+
+(temat nie wybrany)
 
 ### Lemmings
 
@@ -156,3 +164,19 @@ Prototyp (23.05): kafelki, czytanie sceny z pliku, abstrakcyjna klasa bazowa Lem
 #####  M. Walczyński
 
 Wstępne ustalenia: interfejs pozwalający na dodawanie/usuwanie obiektów
+
+### Saper
+
+#### Implementacje
+
+##### A. Kravtsova
+
+Wstępne ustalenia (23.05): klasy plansza, interfejs; flood fill po kliknięciu pustego pola
+
+### Warcaby
+
+#### Implementacje
+
+##### M. Bylicki
+
+Prototyp (23.05): do dodania klasy Plansza, Ruch (skąd-dokąd, nie sekwencja), generowanie ruchów; reguły gry: wykonujemy półruchy, plansza pamięta czyj ruch i ewentualnie którym pionkiem trzeba bić
