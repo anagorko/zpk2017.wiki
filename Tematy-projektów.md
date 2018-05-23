@@ -2,6 +2,8 @@
 
 Symbol (2) obok tematu oznacza, że projekt może być realizowany przez dwie osoby.
 
+***
+
 ### Game of Life (2) 
 
 Krótki film na temat reguł gry w życie: [Stephen Hawkings The Meaning of Life (John Conway's Game of Life segment)](https://www.youtube.com/watch?v=CgOcEZinQ2I).
@@ -26,6 +28,7 @@ Wstępne ustalenia: implementacja Wire World
 
 Prototyp (23.05): implementacja za pomocą Qt Creator (nie Allegro); sama symulacja odbywa się w widget-cie QGraphicsScene
 
+***
 ### Mrówka Langtona 
 
 Zasady: [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
@@ -42,14 +45,17 @@ Prototyp (23.05): potrzebna jest separacja funkcjonalności klas Plansza, Mrówk
 
 Wstępne ustalenia: kilka kolorów, ale jedna mrówka
 
+***
 ### Symulator fizyki 2D
   
 Poglądowa demonstracja: [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
 
+***
 ### Traffic Simulator
 
 Poglądowa demonstracja: [[https://www.youtube.com/watch?v=iHzzSao6ypE]]
 
+***
 ### Fraktal Mandelbrota, IFS 
 
 [Mandelbrot fractal zoom](https://www.youtube.com/watch?v=G_GBwuYuOOs)
@@ -64,6 +70,7 @@ Temat z trzema gwiazdkami: [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqe
 
 Wstępne ustalenia: fraktale Mandelbrota i Julii (zaimplementowane jako obiekty dziedziczace ze wspolnej klasy) wraz z interfejsem pozwalajacym na skalowanie i zapisywanie obrazu.
 
+***
 ### Wykresy funkcji 2D 
 
 [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
@@ -74,10 +81,12 @@ Wstępne ustalenia: fraktale Mandelbrota i Julii (zaimplementowane jako obiekty 
 
 Wstępne ustalenia (23.05): rysowanie wykresów wielomianów; osobna klasa reprezentująca wielomiany; osobna klasa rysująca wykresy.
 
+***
 ### Wykresy funkcji 3D (2)
  
 [Przykład](https://www.google.pl/#q=sin(x)*cos(y))
 
+***
 ### Bryły w 3D 
 
 [Przykład](https://www.youtube.com/watch?v=DHPLn2fH2UI)
@@ -88,6 +97,7 @@ Wstępne ustalenia (23.05): rysowanie wykresów wielomianów; osobna klasa repre
 
 Wstępne ustalenia: ...
 
+***
 ### Bryły w 3D z przesłanianiem (2)
 
 Jak wyżej, ale bryły ze ścianami
@@ -98,20 +108,25 @@ Jak wyżej, ale bryły ze ścianami
 
 Wstępne ustalenia: bryły wypukłe, kolor ściany zależny od kąta, ściany z tyłu przesłonięte, możliwość skalowania i obracania; kilka różnych brył
 
+***
 ### Flashcard Application
 
 Inspiracja: [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
+***
 ### Flappy Bird 
 
+***
 ### Uwaga zakręt (2)
 
 [Achtung Die Kurve! ESL Night Cup Finals](https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10)
 
+***
 ### Lunar Lander 
 
 [Lunar Lander](https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10)
 
+***
 ### Space Invaders 
 
 #### Implementacje
@@ -120,24 +135,30 @@ Inspiracja: [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
 Wstępne ustalenia (23.05): osobne klasy reprezentują gracza, stworki, pociski i bomby
 
+***
 ### Asteroids
 
 (temat nie wybrany)
 
+***
 ### Sokoban (2)
 
 [Level 50](https://www.youtube.com/watch?v=TgWibgp2NwM)
 
+***
 ### Arkanoid (2) 
 
+***
 ### Boulder Dash (2)
 
 [c64 longplay](https://www.youtube.com/watch?v=FiEVfa1OK_o)
 
+***
 ### Lazarus (2)
 
 [Lazarus game](https://www.youtube.com/watch?v=XXHWNhzhGXc)
 
+***
 ### Tetris 
 
 #### Implementacje
@@ -146,8 +167,10 @@ Wstępne ustalenia (23.05): osobne klasy reprezentują gracza, stworki, pociski 
 
 Wstępne ustalenia: tetris dwuosobowy
 
+***
 ### Graph war 
 
+***
 ### Tower Defense 
 
 #### Implementacje
@@ -156,6 +179,7 @@ Wstępne ustalenia: tetris dwuosobowy
 
 Prototyp (23.05, C. Czerwiński): czytanie sceny z pliku; obiekty reprezentujące wieże, stworki, ataki; panel informacyjny z prawej strony ekranu; kierunek poruszania się po ścieżce zakodowany w pliku
 
+***
 ### Side scroller
 
 #### Implementacje
@@ -164,10 +188,12 @@ Prototyp (23.05, C. Czerwiński): czytanie sceny z pliku; obiekty reprezentując
 
 Wstępne ustalenia (23.05): klasy gracz, przeszkody, bonusy, powierzchnia
 
+***
 ### Frogger
 
 (temat nie wybrany)
 
+***
 ### Lemmings
 
 #### Implementacje
@@ -176,6 +202,7 @@ Wstępne ustalenia (23.05): klasy gracz, przeszkody, bonusy, powierzchnia
 
 Prototyp (23.05): kafelki, czytanie sceny z pliku, abstrakcyjna klasa bazowa Leming, podklasy reprezentujące różne lemingi
 
+***
 ### Symulacja grawitacji
 
 #### Implementacje
@@ -184,6 +211,7 @@ Prototyp (23.05): kafelki, czytanie sceny z pliku, abstrakcyjna klasa bazowa Lem
 
 Wstępne ustalenia: interfejs pozwalający na dodawanie/usuwanie obiektów
 
+***
 ### Saper
 
 #### Implementacje
@@ -192,6 +220,7 @@ Wstępne ustalenia: interfejs pozwalający na dodawanie/usuwanie obiektów
 
 Wstępne ustalenia (23.05): klasy plansza, interfejs; flood fill po kliknięciu pustego pola
 
+***
 ### Warcaby
 
 #### Implementacje
