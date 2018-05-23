@@ -102,7 +102,13 @@ Wstępne ustalenia (23.05): rysowanie wykresów wielomianów; osobna klasa repre
 * Lunar Lander 
     - [Lunar Lander](https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10)
 
-* Space Invaders 
+### Space Invaders 
+
+#### Implementacje
+
+##### N. Stopyra
+
+Wstępne ustalenia (23.05): osobne klasy reprezentują gracza, stworki, pociski i bomby
 
 * Asteroids
 
@@ -131,10 +137,18 @@ Wstępne ustalenia (23.05): rysowanie wykresów wielomianów; osobna klasa repre
 
 * Frogger
 
-* Symulator WNE
+### Lemmings
 
-  Agnieszka Jarzębska (do ustalenia)
+#### Implementacje
 
-* Symulacja grawitacji
+#####  A. Jarzębska 
 
-  M. Walczyński
+Prototyp (23.05): kafelki, czytanie sceny z pliku, abstrakcyjna klasa bazowa Leming, podklasy reprezentujące różne lemingi
+
+### Symulacja grawitacji
+
+#### Implementacje
+
+#####  M. Walczyński
+
+Wstępne ustalenia: interfejs pozwalający na dodawanie/usuwanie obiektów
