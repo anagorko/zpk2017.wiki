@@ -108,6 +108,8 @@ Jak wyżej, ale bryły ze ścianami
 
 Wstępne ustalenia: bryły wypukłe, kolor ściany zależny od kąta, ściany z tyłu przesłonięte, możliwość skalowania i obracania; kilka różnych brył
 
+Kolejne ustalenia (23.05): klasy Wierzchołek, Krawędź, Ściana, Bryła. Transformacje na wierzchołkach
+
 ***
 ### Flashcard Application
 
@@ -172,6 +174,8 @@ Wstępne ustalenia (23.05): klasy Paddle, Brick, Ball; detekcja kolizji piłeczk
 ##### Sz. Lesiak, W. Mazur
 
 Wstępne ustalenia: tetris dwuosobowy
+
+Prototyp (23.05): klasy Plansza, Klocek z dziedziczeniem
 
 ##### P. Stępień
 
