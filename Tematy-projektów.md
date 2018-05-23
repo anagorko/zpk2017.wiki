@@ -1,42 +1,78 @@
 ## Tematy projektów
 
-* Game of Life (2) 
-    - [Stephen Hawkings The Meaning of Life (John Conway's Game of Life segment)](https://www.youtube.com/watch?v=CgOcEZinQ2I)
-    - [Symulator](http://www.bitstorm.org/gameoflife/)
-    - [Inne zestawy reguł](http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/)
+Symbol (2) obok tematu oznacza, że projekt może być realizowany przez dwie osoby.
 
-  - Marek Sztyk, Robert Soczewica: rozbudowany interfejs + własny zestaw reguł
-  - O. Voronkova: predefiniowana lista zestawów reguł; predefiniowana lista pozycji startowych; prosty edytor (możliwość zatrzymana/wznowienia symulacji i zmiany stanu komórki)
-  - K. Chyrowicz: Wire World
+### Game of Life (2) 
 
-* Mrówka Langtona 
+Krótki film na temat reguł gry w życie: [Stephen Hawkings The Meaning of Life (John Conway's Game of Life segment)](https://www.youtube.com/watch?v=CgOcEZinQ2I).
 
-    - [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
+[Symulator](http://www.bitstorm.org/gameoflife/) działający w przeglądarce.
 
-    - K. Kleszcz (skalowane pole symulacji, edytor pozycji: kilka mrówek, zmiana koloru pola; dwa kolory)
+Oprócz kanonicznych istnieją [inne zestawy reguł](http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/), które też można implementować.
 
-    - K. Prus (kilka kolorów, ale jedna mrówka)
+#### Implementacje
 
-* Symulator fizyki 2D
+##### Marek Sztyk, Robert Soczewica
+
+Wstępne ustalenia: rozbudowany interfejs (implementowany przez jedną osobę) + własny zestaw reguł pozwalający na mieszanie komórek rozwijających się według innych reguł na jednej planszy (implementowany przez drugą osobę)
+
+##### O. Voronkova
+
+Wstępne ustalenia: predefiniowana lista zestawów reguł; predefiniowana lista pozycji startowych; prosty edytor (możliwość zatrzymana/wznowienia symulacji i zmiany stanu komórki)
+
+##### K. Chyrowicz
+
+Wstępne ustalenia: implementacja Wire World
+
+Prototyp (23.05): implementacja za pomocą Qt Creator (nie Allegro); sama symulacja odbywa się w widget-cie QGraphicsScene
+
+### Mrówka Langtona 
+
+Zasady: [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
+
+#### Implementacje
+
+##### K. Kleszcz
+
+Wstępne ustalenia: skalowane pole symulacji, edytor pozycji: kilka mrówek, zmiana koloru pola; dwa kolory
+
+Prototyp (23.05): potrzebna jest separacja funkcjonalności klas Plansza, Mrówka (np. metoda .wykonajRuch(Plansza) w klasie Mrówka)
+
+##### K. Prus 
+
+Wstępne ustalenia: kilka kolorów, ale jedna mrówka
+
+### Symulator fizyki 2D
   
-    - [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
+Poglądowa demonstracja: [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
 
-* Traffic Simulator
+### Traffic Simulator
 
-    - [[https://www.youtube.com/watch?v=iHzzSao6ypE]]
+Poglądowa demonstracja: [[https://www.youtube.com/watch?v=iHzzSao6ypE]]
 
-* Fraktal Mandelbrota, IFS 
+### Fraktal Mandelbrota, IFS 
 
-    - [Mandelbrot fractal zoom](https://www.youtube.com/watch?v=G_GBwuYuOOs)
-    - [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqeM5c)
-    - [Iterated Function System](https://www.youtube.com/watch?v=53AOzJsGizA)
+[Mandelbrot fractal zoom](https://www.youtube.com/watch?v=G_GBwuYuOOs)
 
-  * Piotr Sadura: fraktale Mandelbrota i Julii (zaimplementowane jako obiekty dziedziczace ze wspolnej klasy) wraz z interfejsem pozwalajacym na skalowanie i zapisywanie obrazu.
+[Iterated Function System](https://www.youtube.com/watch?v=53AOzJsGizA)
 
+Temat z trzema gwiazdkami: [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqeM5c)
 
-* Wykresy funkcji 2D 
+#### Implementacje
 
-    - [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
+##### Piotr Sadura
+
+Wstępne ustalenia: fraktale Mandelbrota i Julii (zaimplementowane jako obiekty dziedziczace ze wspolnej klasy) wraz z interfejsem pozwalajacym na skalowanie i zapisywanie obrazu.
+
+### Wykresy funkcji 2D 
+
+[Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
+
+#### Implementacje
+
+##### K. Żurawska
+
+Wstępne ustalenia (23.05): rysowanie wykresów wielomianów; osobna klasa reprezentująca wielomiany; osobna klasa rysująca wykresy.
 
 * Wykresy funkcji 3D (2)
  
