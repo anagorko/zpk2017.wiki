@@ -148,6 +148,12 @@ Wstępne ustalenia (23.05): osobne klasy reprezentują gracza, stworki, pociski 
 ***
 ### Arkanoid (2) 
 
+#### Implementacje
+
+##### J. Stankiewicz, M. Tsuman
+
+Wstępne ustalenia (23.05): klasy Paddle, Brick, Ball; detekcja kolizji piłeczki z klockami - prostokąt z kołem
+
 ***
 ### Boulder Dash (2)
 
