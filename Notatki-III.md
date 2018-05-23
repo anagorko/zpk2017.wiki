@@ -1,3 +1,9 @@
+# 23 maja 2018
+
+## Omówienie tematów projektów
+
+# 9 maja 2018
+
 ## Projekt - Dynablaster
 
 ```c++
