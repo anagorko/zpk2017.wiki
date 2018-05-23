@@ -129,9 +129,13 @@ Wstępne ustalenia (23.05): osobne klasy reprezentują gracza, stworki, pociski 
 
 * Graph war 
 
-* Tower Defense 
+### Tower Defense 
 
-    - B. Kościug, C. Czerwiński
+#### Implementacje
+
+##### B. Kościug, C. Czerwiński
+
+Prototyp (23.05, C. Czerwiński): czytanie sceny z pliku; obiekty reprezentujące wieże, stworki, ataki; panel informacyjny z prawej strony ekranu; kierunek poruszania się po ścieżce zakodowany w pliku
 
 * Side scroller
 
