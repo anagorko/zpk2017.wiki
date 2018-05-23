@@ -74,33 +74,43 @@ Wstępne ustalenia: fraktale Mandelbrota i Julii (zaimplementowane jako obiekty 
 
 Wstępne ustalenia (23.05): rysowanie wykresów wielomianów; osobna klasa reprezentująca wielomiany; osobna klasa rysująca wykresy.
 
-* Wykresy funkcji 3D (2)
+### Wykresy funkcji 3D (2)
  
-    - [Przykład](https://www.google.pl/#q=sin(x)*cos(y))
+[Przykład](https://www.google.pl/#q=sin(x)*cos(y))
 
-* Bryły w 3D 
+### Bryły w 3D 
 
-  - [Przykład](https://www.youtube.com/watch?v=DHPLn2fH2UI)
+[Przykład](https://www.youtube.com/watch?v=DHPLn2fH2UI)
 
-  - A. Głowacka
+#### Implementacje
 
-* Bryły w 3D z przesłanianiem (2)
+##### A. Głowacka
 
-    - j.w., ale bryły ze ścianami
+Wstępne ustalenia: ...
 
-   - A. Boiko, V. Sukhovetskyi (bryły wypukłe, kolor ściany zależny od kąta, ściany z tyłu przesłonięte, możliwość skalowania i obracania; kilka różnych brył)
+### Bryły w 3D z przesłanianiem (2)
 
-* Flashcard Application
+Jak wyżej, ale bryły ze ścianami
 
-    - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
+#### Implementacje
 
-* Flappy Bird 
+##### A. Boiko, V. Sukhovetskyi 
 
-* Uwaga zakręt (2)
-    - [Achtung Die Kurve! ESL Night Cup Finals](https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10)
+Wstępne ustalenia: bryły wypukłe, kolor ściany zależny od kąta, ściany z tyłu przesłonięte, możliwość skalowania i obracania; kilka różnych brył
 
-* Lunar Lander 
-    - [Lunar Lander](https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10)
+### Flashcard Application
+
+Inspiracja: [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
+
+### Flappy Bird 
+
+### Uwaga zakręt (2)
+
+[Achtung Die Kurve! ESL Night Cup Finals](https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10)
+
+### Lunar Lander 
+
+[Lunar Lander](https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10)
 
 ### Space Invaders 
 
@@ -110,24 +120,33 @@ Wstępne ustalenia (23.05): rysowanie wykresów wielomianów; osobna klasa repre
 
 Wstępne ustalenia (23.05): osobne klasy reprezentują gracza, stworki, pociski i bomby
 
-* Asteroids
+### Asteroids
 
-* Sokoban (2)
-    - [Level 50](https://www.youtube.com/watch?v=TgWibgp2NwM)
+(temat nie wybrany)
 
-* Arkanoid (2) 
+### Sokoban (2)
 
-* Boulder Dash (2)
-    - [c64 longplay](https://www.youtube.com/watch?v=FiEVfa1OK_o)
+[Level 50](https://www.youtube.com/watch?v=TgWibgp2NwM)
 
-* Lazarus (2)
-    - [Lazarus game](https://www.youtube.com/watch?v=XXHWNhzhGXc)
+### Arkanoid (2) 
 
-* Tetris 
+### Boulder Dash (2)
 
-- Szymon Lesiak, Wojciech Mazur: tetris dwuosobowy
+[c64 longplay](https://www.youtube.com/watch?v=FiEVfa1OK_o)
 
-* Graph war 
+### Lazarus (2)
+
+[Lazarus game](https://www.youtube.com/watch?v=XXHWNhzhGXc)
+
+### Tetris 
+
+#### Implementacje
+
+##### Sz. Lesiak, W. Mazur
+
+Wstępne ustalenia: tetris dwuosobowy
+
+### Graph war 
 
 ### Tower Defense 
 
