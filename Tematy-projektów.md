@@ -167,6 +167,10 @@ Wstępne ustalenia (23.05): osobne klasy reprezentują gracza, stworki, pociski 
 
 Wstępne ustalenia: tetris dwuosobowy
 
+##### P. Stępień
+
+Wstępne ustalenia (23.05): ekran początkowy, gra, ekran końcowy (nie zapisujemy wyników); Obiekty: klocki, reprezentowane tablicą 4x4 zero-jedynkową, obrót wokół środka tablicy; w podklasach konstruktory tworzące różne kształty klocków
+
 ***
 ### Graph war 
 
