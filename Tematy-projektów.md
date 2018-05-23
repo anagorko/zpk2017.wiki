@@ -238,3 +238,12 @@ Wstępne ustalenia (23.05): klasy plansza, interfejs; flood fill po kliknięciu 
 ##### M. Bylicki
 
 Prototyp (23.05): do dodania klasy Plansza, Ruch (skąd-dokąd, nie sekwencja), generowanie ruchów; reguły gry: wykonujemy półruchy, plansza pamięta czyj ruch i ewentualnie którym pionkiem trzeba bić
+
+***
+### Analiza techniczna indeksu
+
+#### Implementacje
+
+##### P. Malicki, A. Kozdój
+
+Wstępne ustalenie: pobieranie danych z internetu, wybór indeksu i analiza techniczna; wykres, statystyki
