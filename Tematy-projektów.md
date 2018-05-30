@@ -258,3 +258,10 @@ Wstępne ustalenie: pobieranie danych z internetu, wybór indeksu i analiza tech
 #### F. Szubzda
 
 Wstępne ustalenie (30.05): [inspiracja](https://www.youtube.com/watch?v=QJ_bFOqtTzY)
+
+***
+### Pac Man
+
+#### B. Paszko
+
+Wstępne ustalenie (30.05): oparty na kafelkach
