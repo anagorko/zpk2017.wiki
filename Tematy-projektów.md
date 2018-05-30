@@ -239,7 +239,7 @@ Wstępne ustalenia (23.05): klasy plansza, interfejs; flood fill po kliknięciu 
 
 #### Implementacje
 
-##### M. Bylicki
+##### M. Bylicki, M. Lapina
 
 Prototyp (23.05): do dodania klasy Plansza, Ruch (skąd-dokąd, nie sekwencja), generowanie ruchów; reguły gry: wykonujemy półruchy, plansza pamięta czyj ruch i ewentualnie którym pionkiem trzeba bić
 
@@ -257,4 +257,4 @@ Wstępne ustalenie: pobieranie danych z internetu, wybór indeksu i analiza tech
 
 #### F. Szubzda
 
-Wstępne ustalenie: [inspiracja](https://www.youtube.com/watch?v=QJ_bFOqtTzY)
+Wstępne ustalenie (30.05): [inspiracja](https://www.youtube.com/watch?v=QJ_bFOqtTzY)
