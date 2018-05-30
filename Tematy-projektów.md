@@ -251,3 +251,10 @@ Prototyp (23.05): do dodania klasy Plansza, Ruch (skąd-dokąd, nie sekwencja), 
 ##### P. Malicki, A. Kozdój
 
 Wstępne ustalenie: pobieranie danych z internetu, wybór indeksu i analiza techniczna; wykres, statystyki
+
+***
+### Zombie Game
+
+#### F. Szubzda
+
+Wstępne ustalenie: [inspiracja](https://www.youtube.com/watch?v=QJ_bFOqtTzY)
