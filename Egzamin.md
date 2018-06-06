@@ -7,7 +7,7 @@
 1. Żywot zmiennej na stosie; zmienne globalne i lokalne. Sposób przekazywania argumentów funkcji (przez zmienną, przez wartość). Przesłanianie nazw zmiennych.
 1. Sterta. Operatory `new` i `delete`. Wskaźniki.
 1. Przeładowanie funkcji. Sygnatura, deklaracja i definicja funkcji.
-1. Klasy - struktura: typy składowych (dane i metody). Przykłady klas. Różnica pomiędzy klasą a obiektem. Zmienne statyczne (klasowe).
+1. Klasy - struktura: typy składowych (dane i metody). Przykłady klas. Różnica pomiędzy klasą a obiektem. 
 1. Sekcja publiczna i prywatna klasy, słowo kluczowe `friend`.
 1. Wskaźnik `this`.
 1. Konstruktory i destruktory. Konstruktor domyślny; kopiujący.
