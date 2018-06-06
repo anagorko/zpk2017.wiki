@@ -118,6 +118,12 @@ Inspiracja: [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 ***
 ### Flappy Bird 
 
+#### Implementacje
+
+##### M. Lamus
+
+Wstępne ustalenia (06.06): klasy przeszkoda, gracz, scena. Sama gra.
+
 ***
 ### Uwaga zakręt (2)
 
