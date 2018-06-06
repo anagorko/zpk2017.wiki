@@ -181,6 +181,10 @@ Prototyp (23.05): klasy Plansza, Klocek z dziedziczeniem
 
 Wstępne ustalenia (23.05): ekran początkowy, gra, ekran końcowy (nie zapisujemy wyników); Obiekty: klocki, reprezentowane tablicą 4x4 zero-jedynkową, obrót wokół środka tablicy; w podklasach konstruktory tworzące różne kształty klocków
 
+##### A. Rokicka
+
+Wstępne ustalenia (06.06): gra, tabela wyników; Obiekty: klocki, reprezentowane tablicą 4x4 zero-jedynkową, obrót wokół środka tablicy; w podklasach konstruktory tworzące różne kształty klocków
+
 ***
 ### Graph war 
 
