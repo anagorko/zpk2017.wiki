@@ -95,7 +95,7 @@ Wstępne ustalenia (23.05): rysowanie wykresów wielomianów; osobna klasa repre
 
 ##### A. Głowacka
 
-Wstępne ustalenia: ...
+Wstępne ustalenia: obracanie, skalowanie; w środku: klasa bazowa Bryla + podklasy implementujące różne bryły.
 
 ***
 ### Bryły w 3D z przesłanianiem (2)
