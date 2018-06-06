@@ -17,7 +17,7 @@
 
 ## Algorytmy i struktury danych.
 
-1. Stos (struktura danych) i lista (jedno- i dwustronna) - implementacja i zastosowanie.
+1. Stos (struktura danych) - implementacja i zastosowanie.
 1. Sortowanie - zastosowania i implementacja (sortowanie bąbelkowe, szybkie, przez scalanie).
 1. Algorytm Euklidesa.
 1. Wyszukiwanie binarne.
